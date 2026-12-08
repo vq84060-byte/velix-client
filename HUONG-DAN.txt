@@ -1,0 +1,17 @@
+VELIX CLIENT - BUILD MINECRAFT 1.21.11
+
+- Mod loader: Fabric
+- Minecraft target: 1.21.11
+- Java: 21
+- Fabric API: bat buoc
+
+Cach tao JAR tren Windows:
+1. Cai JDK 21.
+2. Cai Gradle 9.2.1 va them Gradle vao PATH.
+3. Giai nen source.
+4. Chay BUILD-WINDOWS.bat.
+5. JAR duoc tao trong build/libs/.
+
+Luu y: source hien tai chi khai bao minecraft ~1.21.11.
+Khong the xem day la mot JAR dung cho moi phien ban 1.21 tro len.
+Muon ho tro tung ban khac (1.21, 1.21.1, 1.21.4...) can port va build/test rieng.
