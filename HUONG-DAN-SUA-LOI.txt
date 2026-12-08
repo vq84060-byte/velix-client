@@ -1,0 +1,24 @@
+VELIX CLIENT - BUILD FIX
+
+Project target: Minecraft 1.21.11 + Fabric + Java 21.
+This ZIP contains SOURCE CODE, not a ready-to-install JAR.
+
+HOW TO BUILD ON GITHUB:
+1. Create/open your repository: https://github.com/vq84060-byte/velix-client
+2. Remove the old incorrect files from the repository, then upload ALL CONTENTS
+   inside this ZIP to the repository root. Do not upload the ZIP as one file.
+3. Confirm that the repository root shows build.gradle, gradle.properties,
+   settings.gradle, src/ and .github/workflows/build.yml.
+4. Open Actions, choose Build Velix Client, then Run workflow (or push a commit).
+5. Wait for the run to finish. It must be green. Open the run and download the
+   artifact named velix-client-fabric-1.21.11.
+6. Extract the downloaded artifact ZIP. Inside it should be velix-client-0.2.0.jar.
+   This JAR must contain fabric.mod.json. Do NOT install the outer artifact ZIP.
+7. Put the JAR in .minecraft/mods together with Fabric API for Minecraft 1.21.11.
+   Use Java 21 to launch Minecraft 1.21.11 with Fabric.
+
+IMPORTANT:
+- If the workflow fails, open the red job and copy the first compiler/error lines.
+- The workflow now checks the JAR for fabric.mod.json and compiled class files;
+  it will fail instead of uploading an empty/non-mod JAR.
+- This project is configured for Minecraft 1.21.11 only, not every 1.21.x version.
