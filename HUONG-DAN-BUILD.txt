@@ -1,0 +1,25 @@
+VELIX CLIENT - MINECRAFT 1.21.11 / FABRIC / JAVA 21
+
+QUAN TRONG:
+- Giai nen ZIP nay.
+- Mo repository GitHub velix-client.
+- Upload TOAN BO NOI DUNG BEN TRONG ZIP vao thu muc goc repository.
+- Khong upload ca thu muc long ben ngoai va khong upload nguyen file ZIP.
+- Sau khi upload, trang Code phai hien cac muc:
+  .github/
+  src/
+  build.gradle
+  gradle.properties
+  settings.gradle
+
+BUILD:
+- Vao Actions > Build Velix Client > Run workflow.
+- Neu build thanh cong, tai artifact:
+  velix-client-fabric-1.21.11
+
+Workflow moi se tu kiem tra:
+- source co fabric.mod.json va Velix.java
+- JAR dau ra co fabric.mod.json va dev/velix/Velix.class
+Neu thieu source hoac JAR khong day du, workflow se bao loi do thay vi tao artifact rong.
+
+Luu y: ZIP nay la source project, khong phai JAR da build san.
